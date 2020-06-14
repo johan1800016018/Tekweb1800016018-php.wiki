@@ -15,8 +15,8 @@ Script php untuk menangani form diatas sebagai berikut simpan dengan ektensi (.p
  Program PHP dijalankan di WebServer, seperti XAMPP. untuk menjalankannya program PHP harus diletakkan di folder C:\Xampp\htdocs yang meupakan lokasi default untuk meletakan halaman web dan aplikasi web di Xampp. buatlah folder test di htdocs. kemudian buka Web Broswer dan ketik alamat http://localhost/test/form.html .
 
 # Test Koneksi Form dan PHP
-Kemudian test apakah form sudah terhubung dengan php, beri input form lalu kirim jika sudah berhasil akan muncul hasil table seperti ini :
-![php](https://user-images.githubusercontent.com/62320775/84584717-dba6e580-ae31-11ea-9b21-06f5c411ac46.JPG
+Kemudian test apakah form sudah terhubung dengan php, beri input form lalu kirim jika sudah berhasil akan muncul hasil table seperti ini : 
+![php](https://user-images.githubusercontent.com/62320775/84584717-dba6e580-ae31-11ea-9b21-06f5c411ac46.JPG)
 
 namun, jika muncul source code script php saat anda menekan tombol kirim, seperti yang saya alami itu dikarenkan web broswesr tidak bisa mengekseskusi file php jadi anda harus mengunakan web server untuk menjalankanya, dengan koneksi localhost.
 ex : error yang disebabkan php tidak bisa dieksekusi oleh web broswer (chrom)
@@ -32,5 +32,8 @@ sehingga akan tampilan antarmukanya akan seperti ini.
 
 kemudian tambah script berikt di mhs.php untuk menangani input dari **bahasa pemrograman di kuasai** , scriptnya sebagai berikut : 
 ![php2](https://user-images.githubusercontent.com/62320775/84585036-8240b580-ae35-11ea-9635-7cd839ecb02f.JPG)
+
+kemudian test apakah kedunya sudah tersambung , jika output seperti gambar dibawah ini artinya form.html dan php.html sudah terkoneksi.
+![output2](https://user-images.githubusercontent.com/62320775/84585117-76092800-ae36-11ea-8672-3aa50cfbef72.JPG)
 
 
